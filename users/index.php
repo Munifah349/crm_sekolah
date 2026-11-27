@@ -145,7 +145,7 @@ if ($result && mysqli_num_rows($result) > 0) {
         <a href="../laporan/index.php" style="justify-content: flex-start; gap: 10px;">📋 Laporan</a>
         <a href="index.php" class="active" style="justify-content: flex-start; gap: 10px;">🧑 Pengguna</a>
         <a href="../pengaturan/index.php" style="justify-content: flex-start; gap: 10px;">⚙️ Pengaturan</a>
-        <a href="logout.php" style="position: absolute; bottom: 20px; width: 100%; justify-content: flex-start; gap: 10px;">🚪 Logout</a>
+        <a href="../logout.php" style="position: absolute; bottom: 20px; width: 100%; justify-content: flex-start; gap: 10px;">🚪 Logout</a>
     </div>
 
     <!-- MAIN CONTENT -->

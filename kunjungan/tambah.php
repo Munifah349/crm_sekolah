@@ -179,7 +179,7 @@ if (isset($_POST['simpan'])) {
     <div class="sidebar">
         <h4>📈 CRM System</h4>
         <a href="../dashboard.php">🏠 Dashboard</a>
-        <a href="../index.php" class="active">👥 Kunjungan</a>
+        <a href="index.php" class="active">👥 Kunjungan</a>
         <a href="javascript:void(0);" data-bs-toggle="collapse" data-bs-target="#menuCrm" style="justify-content: space-between; align-items: center;">
             <div style="display: flex; gap: 10px; align-items: center;">
                 <span>👤</span>
@@ -324,5 +324,12 @@ if (isset($_POST['simpan'])) {
         </div>
     </div>
 
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
 </body>
 </html>

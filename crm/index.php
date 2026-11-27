@@ -243,7 +243,7 @@ $inisial      = strtoupper(substr($words[0], 0, 1));
         <a href="../laporan/index.php">📋 Laporan</a>
         <a href="../users/index.php">🧑 Pengguna</a>
         <a href="../pengaturan/index.php">⚙ Pengaturan</a>
-        <a href="logout.php" style="position: absolute; bottom: 20px; width: 100%;">🚪 Logout</a>
+        <a href="../logout.php" style="position: absolute; bottom: 20px; width: 100%;">🚪 Logout</a>
     </div>
 
     <!-- MAIN CONTENT -->
